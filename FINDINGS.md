@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/angular/openai-agents-python (Angular pages), found by following each page verbatim in this harness. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
 
-Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.90.2 (`@copilotkit/core` 1.90.2), `@ag-ui/client` 1.0.5, `@angular/core` 22.3.0 · `openai-agents` 0.26.0, `ag-ui-openai-agents` 0.2.0, FastAPI / uvicorn, model gpt-4.1-mini · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-11-20 (no drift since). CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/angular` 0.6.0, `@copilotkit/runtime` 1.90.2 (`@copilotkit/core` 1.90.2), `@ag-ui/client` 1.0.5, `@angular/core` 22.3.0 · `openai-agents` 0.26.0, `ag-ui-openai-agents` 0.2.0, FastAPI / uvicorn, model gpt-6-luna · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-11-20 (no drift since). CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers (seen with `ng serve` and normal use of the page)
 

@@ -27,7 +27,7 @@ AGENTS = {  # ADDED: never defined on the page
         Agent(
             name="assistant",
             instructions="You are a helpful assistant embedded in a CopilotKit app.",
-            model="gpt-4.1-mini",
+            model="gpt-6-luna",
         )
     ),
     "subagents": OpenAIAgentsAgent(subagents_agent),  # CHANGED: Sub-agents page; the page never registers it
