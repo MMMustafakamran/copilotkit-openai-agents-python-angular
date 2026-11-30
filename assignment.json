@@ -1,0 +1,450 @@
+{
+ "framework": "OpenAI Agents (Python)",
+ "ui": "angular",
+ "repo": "openai-agents-python-angular",
+ "docBase": "https://docs.copilotkit.ai/angular/openai-agents-python/",
+ "versions": {
+  "@copilotkit/angular": "0.6.0",
+  "@copilotkit/runtime": "1.90.2",
+  "@copilotkit/core": "1.90.2",
+  "@ag-ui/client": "1.0.5",
+  "@angular/core": "22.3.0",
+  "openai-agents": "0.26.0",
+  "ag-ui-openai-agents": "0.2.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "quickstartBlocked": "the Angular quickstart's OpenAI Agents backend is a fragment (_common.py has no imports, SLUG/get_forwarded_headers undefined; agent_server.py uses AGENTS and lifespan that are never defined, and no Agent is ever shown) and no runtime server is shown for Angular, so a reader has no working Angular app to build on",
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Angular",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: the OpenAI Agents backend code is a fragment (_common.py has no imports and undefined SLUG/get_forwarded_headers, agent_server.py uses AGENTS and lifespan that are never defined, no Agent is shown) and no runtime server is shown for Angular; the linked runtime guide only has a Next.js route."
+   ],
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the page's AppComponent mounts the popup and the sidebar together; both launchers sit on the same spot, so the popup launcher click opens the sidebar. Mount one at a time."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-02-PrebuiltComponents",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-03-MultimodalAttachments",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: backend setup is on the generic /voice page (Next.js only)."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-04-Voice",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-05-ClfCss",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-06-ClfSlots",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Issue: runAgent({ agent }) fails ng serve compile (TS2739 AbstractAgent), angular and core ship different ag-ui versions."
+   ],
+   "links": []
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: drawer lists threads; needs an Intelligence runtime the page never mentions."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-08-ThreadsDrawer",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: selectedThreadId is never defined and the page never says the list needs a CopilotKit Intelligence runtime."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-09-HeadlessThreads",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-10-FrontendTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "gen-ui-tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-11-GenUiToolBased",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "gen-ui-tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the weather tool fetches /api/weather, which the page leaves to the reader; without it the card shows no weather."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-12-GenUiToolRendering",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: catalog: productCatalog is never defined (nor dynamicString, AcmeBadge, PanelComponent), so A2UI stays off and nothing renders."
+   ],
+   "links": []
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: the page assumes your own MCP server and runtime mcpApps config; none is given, so the agent has no app to open."
+   ],
+   "links": [
+    {
+     "clip": "OAP-angular-14-McpApps",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: with the page's openGenerativeUI provider config, no sandboxed UI ever renders; the page shows nothing else that is needed."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    9
+   ],
+   "notes": [
+    "Issue: after Mark high priority the agent can't tell the priority; the page shows no backend side, and the quickstart agent never reads the state written with agent.setState."
+   ],
+   "links": []
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-17-AgentReadonly",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-18-HitlOverview",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    11
+   ],
+   "notes": [
+    "Issue: no backend that pauses is shown, injectInterrupt(\"default\") watches an agent that never interrupts, and the interrupt payload shape (title/choices) is never given."
+   ],
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    12
+   ],
+   "notes": [
+    "Issue: injectAgentStore(\"ticketing\") needs a ticketing agent that is never shown or registered, and no backend that interrupts is given."
+   ],
+   "links": []
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "OAP-angular-21-WebMcp",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multi-agent-subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    13
+   ],
+   "notes": [
+    "Issue: the Angular snippet is a class fragment (readDelegations, subAgentRendererConfig, SubAgentName never defined) and the Code tab's frontend is React/Next.js only, so there is no Angular delegation log to build; the agent itself also needs demo_agents._common, never shown."
+   ],
+   "links": []
+  },
+  {
+   "id": "auth",
+   "label": "Authentication",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "auth",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "links": [
+    {
+     "clip": "OAP-angular-23-Auth",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "links": [
+    {
+     "clip": "OAP-angular-24-Inspector",
+     "loom": null
+    }
+   ]
+  }
+ ]
+}
