@@ -25,3 +25,4 @@ runs/
 frontend/VERSIONS.md
 .DS_Store
 Thumbs.db
+out/
